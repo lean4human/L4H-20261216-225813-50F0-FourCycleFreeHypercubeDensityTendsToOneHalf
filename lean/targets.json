@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-225813-50F0-FourCycleFreeHypercubeDensityTendsToOneHalf",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f2b3e1e30fef3dcc4b36ac7103b46d74949e887974fb1a91410262bad3a08afd",
+      "source": {
+        "revision": "064e803575d4e3fabc7f2f62fb6b9a02527d5eac",
+        "path": "README.md",
+        "sha256": "9ed645dc900eeabbdab8c85cf2322eafb0077369e70d5e60119738b0ab1ca023",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1984), printed and PDF page 8, item 10, the conjectured four-cycle threshold. Erdős Problems, Problem 86, opening question. The index also cites Erdős (1991), pp. 397–406, and Erdős (1993), p. 343.",
+        "prior_credit": "Paul Erdős posed the asymptotic threshold conjecture. Erdős Problems credits his 1991 chapter with a lower bound for the maximum edge count of a four-cycle-free subgraph that exceeds half the cube’s edges."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every real $\\varepsilon>0$ there is an integer $N\\ge 1$ such that for every dimension $n\\ge N$, each subgraph $H$ of $Q_n$ with\n$$|E(H)|\\ge \\left(\\frac12+\\varepsilon\\right)n2^{n-1}$$\ncontains a cycle of length four?\n\nEquivalently, if $f(n)$ is the maximum number of edges in a four-cycle-free subgraph of $Q_n$, does\n$$\\limsup_{n\\to\\infty}\\frac{f(n)}{n2^{n-1}}\\le\\frac12$$\nhold?",
+          "title": "Does the maximum edge density of four-cycle-free hypercube subgraphs tend to one half? (Erdős Problem 86)",
+          "value": "This is a Turán problem with the hypercube as the host graph. Formalization fixes the edge density, the permitted edge subsets and the quantifiers on the tolerance and dimension. The conjectured upper bound and the known lower bound would together determine the limiting maximum density."
+        },
+        "zh": {
+          "statement": "是否对每个实数 $\\varepsilon>0$，都存在整数 $N\\ge 1$，使得对每个维数 $n\\ge N$，只要 $Q_n$ 的子图 $H$ 满足\n$$|E(H)|\\ge \\left(\\frac12+\\varepsilon\\right)n2^{n-1}$$\n它就含有一个长度为四的圈？\n\n等价地，设 $f(n)$ 为 $Q_n$ 中无四圈子图的最大边数。是否有\n$$\\limsup_{n\\to\\infty}\\frac{f(n)}{n2^{n-1}}\\le\\frac12$$\n成立？",
+          "title": "超立方体中无四圈子图的最大边密度是否趋于一半？（Erdős 第 86 题）",
+          "value": "这是以超立方体为宿主图的图兰问题。形式化明确了边密度、允许保留的边集，以及误差和维数的量词。猜想给出的上界与已知下界合在一起将确定最大边密度的极限。"
+        }
+      }
+    }
+  }
 }
